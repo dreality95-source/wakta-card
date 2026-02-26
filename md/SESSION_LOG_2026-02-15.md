@@ -24,3 +24,11 @@
 - src/data/members.ts — 16명 cardImage 경로 추가
 - public/assets/cards/ — 신규 17장 + 교체 2장
 - public/assets/cards-webp/ — 53장 WebP 재생성
+
+### 4. 쿰멤 크루 멤버 업데이트
+- 기존 멤버 9명에 쿰멤 소속 추가: 진희, 길버트, 제갈 통, 강풍, 구호선, 하율 옹, 서애라, 야구자, 공주 샤샤
+- 신규 멤버 2명 추가: 마법소녀 이드, 버드
+- 쿰멤 총 인원: 11명 → 22명
+
+**수정 파일:**
+- src/data/members.ts
