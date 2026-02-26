@@ -14,3 +14,13 @@
 - src/components/Header.tsx — max-w 1600px
 - src/components/Footer.tsx — max-w 1600px
 - src/app/members/page.tsx — 검색바 + 메인 컨텐츠 max-w 1600px
+
+### 3. 카드 이미지 추가/교체 (19장)
+- 교체: 길버트, 독고혜지 (2장)
+- 신규: 우왁굳, 아이네, 징버거, 릴파, 주르르, 고세구, 비챤, 루딘, 바룬상, 로즈, 촌장 고봉, 제갈통, 강풍, 사야, 하율 옹, 서애라, 맹기산 (17장)
+- WebP 변환: 53장 전체 재생성 완료
+
+**수정 파일:**
+- src/data/members.ts — 16명 cardImage 경로 추가
+- public/assets/cards/ — 신규 17장 + 교체 2장
+- public/assets/cards-webp/ — 53장 WebP 재생성

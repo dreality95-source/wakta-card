@@ -2,15 +2,15 @@ import { Member } from '@/types';
 
 export const members: Member[] = [
   // ========== 우왁굳 ==========
-  { id: 0, name: '우왁굳', category: ['waktaverse'], cardImage: '', description: '왁타버스 리더', youtubeUrl: 'https://www.youtube.com/@woowakgood', soopUrl: 'https://www.sooplive.co.kr/station/ecvhao' },
+  { id: 0, name: '우왁굳', category: ['waktaverse'], cardImage: '/assets/cards/우왁굳.png', description: '왁타버스 리더', youtubeUrl: 'https://www.youtube.com/@woowakgood', soopUrl: 'https://www.sooplive.co.kr/station/ecvhao' },
 
   // ========== 이세돌 ==========
-  { id: 48, name: '아이네', category: ['isedol'], cardImage: '', description: '테스트', youtubeUrl: 'https://www.youtube.com/@INE_', soopUrl: 'https://ch.sooplive.co.kr/inehine' },
-  { id: 49, name: '징버거', category: ['isedol'], cardImage: '', description: '테스트', youtubeUrl: 'https://www.youtube.com/@jingburger', soopUrl: 'https://ch.sooplive.co.kr/jingburger1' },
-  { id: 50, name: '릴파', category: ['isedol'], cardImage: '', description: '테스트', youtubeUrl: 'https://www.youtube.com/@lilpa', soopUrl: 'https://ch.sooplive.co.kr/lilpa0309' },
-  { id: 51, name: '주르르', category: ['isedol'], cardImage: '', description: '테스트', youtubeUrl: 'https://www.youtube.com/@JU_RURU', soopUrl: 'https://ch.sooplive.co.kr/cotton1217' },
-  { id: 52, name: '고세구', category: ['isedol'], cardImage: '', description: '테스트', youtubeUrl: 'https://www.youtube.com/@gosegu', soopUrl: 'https://ch.sooplive.co.kr/gosegu2' },
-  { id: 53, name: '비챤', category: ['isedol'], cardImage: '', description: '테스트', youtubeUrl: 'https://www.youtube.com/@viichan116', soopUrl: 'https://ch.sooplive.co.kr/viichan6' },
+  { id: 48, name: '아이네', category: ['isedol'], cardImage: '/assets/cards/아이네.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@INE_', soopUrl: 'https://ch.sooplive.co.kr/inehine' },
+  { id: 49, name: '징버거', category: ['isedol'], cardImage: '/assets/cards/징버거.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@jingburger', soopUrl: 'https://ch.sooplive.co.kr/jingburger1' },
+  { id: 50, name: '릴파', category: ['isedol'], cardImage: '/assets/cards/릴파.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@lilpa', soopUrl: 'https://ch.sooplive.co.kr/lilpa0309' },
+  { id: 51, name: '주르르', category: ['isedol'], cardImage: '/assets/cards/주르르.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@JU_RURU', soopUrl: 'https://ch.sooplive.co.kr/cotton1217' },
+  { id: 52, name: '고세구', category: ['isedol'], cardImage: '/assets/cards/고세구.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@gosegu', soopUrl: 'https://ch.sooplive.co.kr/gosegu2' },
+  { id: 53, name: '비챤', category: ['isedol'], cardImage: '/assets/cards/비챤.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@viichan116', soopUrl: 'https://ch.sooplive.co.kr/viichan6' },
 
   // ========== 고정멤버 ==========
   { id: 1, name: '곽춘식', category: ['fixed'], cardImage: '/assets/cards/곽춘식.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@chunshik419', soopUrl: 'https://www.sooplive.co.kr/station/kwakchunshik' },
@@ -49,16 +49,16 @@ export const members: Member[] = [
   { id: 34, name: '버터우스 3세', category: ['fixed'], cardImage: '/assets/cards/버터우스.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@butterusiii', soopUrl: 'https://www.sooplive.co.kr/station/butteruslll' },
   { id: 35, name: '성기사 샬롯', category: ['fixed'], cardImage: '/assets/cards/샬롯.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@Charlotte_0715', soopUrl: 'https://www.sooplive.co.kr/station/sl0724' },
   { id: 36, name: '메카 맹기산', category: ['fixed'], cardImage: '/assets/cards/맹기산.png', description: '테스트', youtubeUrl: '', soopUrl: 'https://www.sooplive.co.kr/station/maenggisan' },
-  { id: 37, name: '도깨비 루딘', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: 'https://www.youtube.com/@%EB%8F%84%EA%B9%A8%EB%B9%84%EB%A3%A8%EB%94%98', soopUrl: 'https://www.sooplive.co.kr/station/xxxx922' },
-  { id: 38, name: '바룬상', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: '', soopUrl: '' },
-  { id: 39, name: '코드네임 로즈', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: '', soopUrl: 'https://www.sooplive.co.kr/station/coderose' },
-  { id: 40, name: '촌장 고봉', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: '', soopUrl: 'https://www.sooplive.co.kr/station/goatgobong' },
-  { id: 41, name: '제갈 통', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: 'https://www.youtube.com/@%EC%A0%9C%EA%B0%88%ED%86%B5', soopUrl: 'https://www.sooplive.co.kr/station/jegaltong' },
-  { id: 42, name: '방랑검객 강풍', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: 'https://www.youtube.com/@%EA%B0%95%ED%92%8Dwaktaverse', soopUrl: 'https://www.sooplive.co.kr/station/kangpoong' },
-  { id: 43, name: '무녀 사야', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: '', soopUrl: '' },
+  { id: 37, name: '도깨비 루딘', category: ['fixed'], cardImage: '/assets/cards/루딘.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@%EB%8F%84%EA%B9%A8%EB%B9%84%EB%A3%A8%EB%94%98', soopUrl: 'https://www.sooplive.co.kr/station/xxxx922' },
+  { id: 38, name: '바룬상', category: ['fixed'], cardImage: '/assets/cards/바룬상.png', description: '테스트', youtubeUrl: '', soopUrl: '' },
+  { id: 39, name: '코드네임 로즈', category: ['fixed'], cardImage: '/assets/cards/로즈.png', description: '테스트', youtubeUrl: '', soopUrl: 'https://www.sooplive.co.kr/station/coderose' },
+  { id: 40, name: '촌장 고봉', category: ['fixed'], cardImage: '/assets/cards/촌장 고봉.png', description: '테스트', youtubeUrl: '', soopUrl: 'https://www.sooplive.co.kr/station/goatgobong' },
+  { id: 41, name: '제갈 통', category: ['fixed'], cardImage: '/assets/cards/제갈통.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@%EC%A0%9C%EA%B0%88%ED%86%B5', soopUrl: 'https://www.sooplive.co.kr/station/jegaltong' },
+  { id: 42, name: '방랑검객 강풍', category: ['fixed'], cardImage: '/assets/cards/강풍.png', description: '테스트', youtubeUrl: 'https://www.youtube.com/@%EA%B0%95%ED%92%8Dwaktaverse', soopUrl: 'https://www.sooplive.co.kr/station/kangpoong' },
+  { id: 43, name: '무녀 사야', category: ['fixed'], cardImage: '/assets/cards/사야.png', description: '테스트', youtubeUrl: '', soopUrl: '' },
   { id: 44, name: '구호선', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: '', soopUrl: 'https://www.sooplive.co.kr/station/impigeon999' },
-  { id: 45, name: '하율 옹', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: '', soopUrl: '' },
-  { id: 46, name: '서애라', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: '', soopUrl: 'https://www.sooplive.co.kr/station/cheongchun25' },
+  { id: 45, name: '하율 옹', category: ['fixed'], cardImage: '/assets/cards/하율 옹.png', description: '테스트', youtubeUrl: '', soopUrl: '' },
+  { id: 46, name: '서애라', category: ['fixed'], cardImage: '/assets/cards/서애라.png', description: '테스트', youtubeUrl: '', soopUrl: 'https://www.sooplive.co.kr/station/cheongchun25' },
   { id: 47, name: '상 가르마', category: ['fixed'], cardImage: '', description: '테스트', youtubeUrl: '', soopUrl: '' },
 
   // ========== 중간계 + 고멤고멤 ==========
