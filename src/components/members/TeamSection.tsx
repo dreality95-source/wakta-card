@@ -10,15 +10,29 @@ interface TeamSectionProps {
   onCardClick: (member: Member) => void;
 }
 
+// 크루 표시 순서 (우선순위가 높은 크루를 먼저 배치)
+const CREW_PRIORITY: string[] = [
+  '쿰멤', '쿰트리트', '창멤', '혜멤', '몸멤',
+  '아최레이블', '플로네스', '갈멤', '튠토피아', '봉멤',
+  '구리노스', '권멤', '버힙동',
+];
+
 function getTeamOrder(): string[] {
-  const order: string[] = [];
+  const found: string[] = [];
   allMembers.forEach((m) => {
     const team = m.description;
-    if (team && !order.includes(team) && team !== '테스트' && team !== '왁타버스 리더') {
-      order.push(team);
+    if (team && !found.includes(team) && team !== '테스트' && team !== '왁타버스 리더') {
+      found.push(team);
     }
   });
-  return order;
+  return found.sort((a, b) => {
+    const idxA = CREW_PRIORITY.indexOf(a);
+    const idxB = CREW_PRIORITY.indexOf(b);
+    if (idxA === -1 && idxB === -1) return 0;
+    if (idxA === -1) return 1;
+    if (idxB === -1) return -1;
+    return idxA - idxB;
+  });
 }
 
 export default function TeamSection({ members, onCardClick }: TeamSectionProps) {
